@@ -1,0 +1,24 @@
+Emily Watson
+Category: Product Management
+Email: emily.w@example.com | Phone: +1 (555) 015-6789
+========================================
+
+PROFESSIONAL SUMMARY
+Strategic Product Manager with 6 years of experience driving SaaS and FinTech product lifecycles. Expert in translating customer feedback into actionable engineering roadmaps. Strong analytical background.
+
+SKILLS & TECHNOLOGIES
+Product Strategy, Agile, Scrum, Jira, Product Roadmap, User Research, SQL, A/B Testing, Tableau, Market Analysis
+
+PROFESSIONAL EXPERIENCE
+Total Experience: 6 years
+- Senior Product Manager - FinTech Hub: Defined vision and roadmap for a new peer-to-peer payment feature. Drove cross-functional team of 10 engineers and designers. Increased active user metric by 25% in the first quarter post-launch.
+- Product Owner - SaaS Solutions: Managed backlogs, wrote user stories, and prioritized features. Conducted 30+ customer interviews to validate product requirements. Built analytics dashboards using Tableau.
+
+EDUCATION
+- MBA - Kellogg School of Management
+- BS in Business Administration - Boston University
+
+CERTIFICATIONS
+- Certified Scrum Product Owner (CSPO)
+- Pragmatic Institute Certified (Level VI)
+

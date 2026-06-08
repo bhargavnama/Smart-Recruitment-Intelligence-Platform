@@ -1,0 +1,23 @@
+Elena Rostova
+Category: Data Science
+Email: elena.r@example.com | Phone: +1 (555) 011-8899
+========================================
+
+PROFESSIONAL SUMMARY
+PhD-level Machine Learning Engineer with 6 years of specialized experience in Computer Vision and Deep Learning. Expert in TensorFlow and PyTorch architectures. Author of 3 publications in ML conferences.
+
+SKILLS & TECHNOLOGIES
+Python, TensorFlow, Keras, Deep Learning, Computer Vision, OpenCV, SQL, Docker, PyTorch, GPU Programming
+
+PROFESSIONAL EXPERIENCE
+Total Experience: 6 years
+- Senior ML Researcher - VisionSystems: Developed real-time object detection models for autonomous vehicle feeds. Implemented custom convolutional layers in TensorFlow, improving mAP by 8%. Distributed training across multi-GPU clusters.
+- Computer Vision Engineer - Robotics Labs: Programmed robotic arm guidance algorithms using OpenCV and Keras. Designed a calibration system that increased accuracy by 15%.
+
+EDUCATION
+- PhD in Electrical Engineering - Georgia Tech
+- MS in Applied Mathematics - Moscow State University
+
+CERTIFICATIONS
+- NVIDIA Deep Learning Institute Certificate
+

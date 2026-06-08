@@ -1,0 +1,25 @@
+Job Title: Senior Data Scientist / Machine Learning Engineer
+Department: AI Research & Development
+Required Experience: 5+ years
+
+Role Overview:
+We are looking for a Senior Data Scientist to lead our Natural Language Processing (NLP) initiatives. You will design, train, and deploy advanced machine learning models (specifically Transformer-based models and PyTorch pipelines) to extract insights from structured and unstructured text data.
+
+Required Skills:
+- Programming: Python, SQL, Git
+- Machine Learning & Deep Learning: PyTorch, TensorFlow, Scikit-Learn, NLP, Transformers
+- Data Libraries: pandas, numpy, Scikit-Learn
+- Deployment & DevOps: Docker, AWS, Cloud Platforms
+- Strong background in data visualization and reporting.
+
+Preferred Certifications:
+- AWS Certified Machine Learning - Specialty
+- Google Cloud Professional Data Engineer or equivalent
+
+Education Requirements:
+- MS or PhD in Computer Science, Data Science, Statistics, or a related quantitative field.
+
+Key Responsibilities:
+- Lead the implementation of Transformer-based models for text classification and information extraction.
+- Design data preprocessing and feature engineering pipelines.
+- Collaborate with frontend engineers to build data visualization dashboards.

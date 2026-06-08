@@ -1,0 +1,22 @@
+David Chen
+Category: Software Engineering
+Email: dchen@example.com | Phone: +1 (555) 014-9876
+========================================
+
+PROFESSIONAL SUMMARY
+Passionate Full Stack Engineer specializing in Frontend Development with React and TypeScript. 4 years of professional experience building responsive, accessible, and fast web applications. Experienced in modern REST architectures.
+
+SKILLS & TECHNOLOGIES
+React, TypeScript, Node.js, Express, MongoDB, JavaScript, HTML5, CSS3, Redux, Docker, Jest, Git
+
+PROFESSIONAL EXPERIENCE
+Total Experience: 4 years
+- Senior Frontend Developer - InnovateApp: Architected modern React/TypeScript dashboard with complex data visualization widgets. Reduced bundle size by 35% using code splitting. Mentored 3 junior developers.
+- Full Stack Developer - WebStudio: Developed RESTful APIs with Node.js and Express. Integrated Stripe payments and Auth0 authentication. Maintained MongoDB databases with Mongoose schemas.
+
+EDUCATION
+- BS in Computer Science - University of Washington
+
+CERTIFICATIONS
+- Certified Scrum Developer (CSD)
+

@@ -1,0 +1,20 @@
+Job Title: Full Stack Developer / React Frontend Specialist
+Department: Engineering
+Required Experience: 3+ years
+
+Role Overview:
+We are seeking a Frontend Engineer with strong React and TypeScript experience. You will collaborate with product designers to implement pixel-perfect user interfaces, custom dashboards, and data visualization components.
+
+Required Skills:
+- Frontend: React, TypeScript, JavaScript, HTML5, CSS3, Redux, Tailwind CSS, Jest
+- Backend & DB: Node.js, Express, MongoDB
+- Tools & DevOps: Git, Docker, REST APIs
+- Familiarity with agile workflows and UI design patterns.
+
+Education Requirements:
+- BS in Computer Science, Software Engineering, or related technical field.
+
+Key Responsibilities:
+- Build highly responsive visual components and interactive data tables.
+- Optimize frontend bundles for maximum performance and speed.
+- Write Jest unit tests for frontend components.
